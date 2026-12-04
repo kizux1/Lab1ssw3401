@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'custom_button.dart';
+import 'custom_text.dart';
 
 void main() {
   runApp(const MyApp());
@@ -27,26 +29,17 @@ class MyApp extends StatelessWidget {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                const Text(
+                const CustomText(
                   'My First Flutter App',
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontSize: 32,
-                    color: Colors.white,
-                  ),
+                  fontSize: 32,
+                  color: Colors.white,
                 ),
                 const SizedBox(height: 20),
-                TextButton(
+                CustomButton(
+                  label: 'Click Me!',
                   onPressed: () {
-                    print('Hello Flutter!');
+                    debugPrint('Hello Flutter!');
                   },
-                  child: const Text(
-                    'Click Me!',
-                    style: TextStyle(
-                      fontSize: 20,
-                      color: Colors.white,
-                    ),
-                  ),
                 ),
               ],
             ),
