@@ -1,17 +1,36 @@
-# flutter_application_1
+# Lab1ssw3401 — First Flutter App
 
-A new Flutter project.
+A simple introductory Flutter application demonstrating custom reusable `StatelessWidget` components, gradient background layout, and button callbacks.
+
+## Features
+
+- Vertical linear gradient background (`Colors.blue` to `Colors.purple`)
+- Centered `Column` layout displaying a custom heading and interactive button
+- Reusable `CustomText` widget with configurable size, color, weight, style, and alignment
+- Reusable `CustomButton` widget wrapping `TextButton` with callback handling (`_handleButtonPressed`)
+- Widget test verifying component rendering and button interaction
+
+## Project Structure
+
+- `lib/main.dart` — Application entry point (`main`), `MyApp` root widget, gradient layout, and button callback
+- `lib/custom_text.dart` — Reusable `CustomText` widget supporting `fontSize`, `color`, `fontWeight`, `fontStyle`, and `textAlign`
+- `lib/custom_button.dart` — Reusable `CustomButton` widget using `CustomText` and a required `onPressed` callback
+- `test/widget_test.dart` — Widget test for `CustomText`, `CustomButton`, and tap behavior
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Run the following commands from the project root:
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+# Install dependencies
+flutter pub get
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+# Run the application
+flutter run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Run static analysis
+flutter analyze
+
+# Run widget tests
+flutter test
+```

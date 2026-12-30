@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+/// A reusable styled text widget used across the app.
 class CustomText extends StatelessWidget {
   const CustomText(
     this.text, {
@@ -7,6 +8,7 @@ class CustomText extends StatelessWidget {
     this.fontSize = 32,
     this.color = Colors.white,
     this.fontWeight = FontWeight.normal,
+    this.fontStyle = FontStyle.normal,
     this.textAlign = TextAlign.center,
   });
 
@@ -14,6 +16,7 @@ class CustomText extends StatelessWidget {
   final double fontSize;
   final Color color;
   final FontWeight fontWeight;
+  final FontStyle fontStyle;
   final TextAlign textAlign;
 
   @override
@@ -25,6 +28,7 @@ class CustomText extends StatelessWidget {
         fontSize: fontSize,
         color: color,
         fontWeight: fontWeight,
+        fontStyle: fontStyle,
       ),
     );
   }

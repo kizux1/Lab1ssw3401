@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+
 import 'custom_text.dart';
 
+/// A reusable button widget that renders a [CustomText] label and invokes
+/// the provided [onPressed] callback when tapped.
 class CustomButton extends StatelessWidget {
   const CustomButton({
     super.key,
@@ -22,17 +25,12 @@ class CustomButton extends StatelessWidget {
     return TextButton(
       onPressed: onPressed,
       style: TextButton.styleFrom(
-        backgroundColor: backgroundColor ?? Colors.white.withValues(alpha: 0.15),
+        backgroundColor:
+            backgroundColor ?? Colors.white.withValues(alpha: 0.15),
         padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(12),
-        ),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
       ),
-      child: CustomText(
-        label,
-        fontSize: fontSize,
-        color: textColor,
-      ),
+      child: CustomText(label, fontSize: fontSize, color: textColor),
     );
   }
 }
